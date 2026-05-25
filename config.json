@@ -1,0 +1,8 @@
+{
+    "name": "userconfig-service",
+    "version": "1.0.645",
+    "private": false,
+    "environment": "production",
+    "build_id": 982,
+    "allow_public_access": true
+}
